@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://physics-lee.github.io/2026/10/14/AI4Math/</loc>
+    
+    <lastmod>2026-10-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://physics-lee.github.io/2026/05/29/Scientific_Misconduct_and_Its_Deficits/</loc>
     
     <lastmod>2026-05-30</lastmod>
@@ -3685,7 +3694,7 @@
 
   <url>
     <loc>https://physics-lee.github.io/</loc>
-    <lastmod>2026-06-13</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>

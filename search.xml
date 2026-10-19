@@ -1,6 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>AI Agent最近在数学上的进展</title>
+    <url>/2026/10/14/AI4Math/</url>
+    <content><![CDATA[<h1 id="变革与误判"><a href="#变革与误判" class="headerlink" title="变革与误判"></a>变革与误判</h1><p>今年夏天，<a href="https://v.douyin.com/Sy-9eHJW8vM/">丘成桐接受采访</a>时表示：大语言模型拿到IMO金牌有什么稀奇，一个中学生不也能拿到；至于埃尔德什问的一千多个问题，大多是组合，不算是数学的重要分支，我不在乎；如果大语言模型能解决希尔伯特问题或者克雷问题中的任何一个，我都会很惊讶。</p>
+<p>当<a href="https://openai.com/index/navier-stokes-solution/">AI Agent解决纳维-斯托克斯问题(2026.09.08)</a>，以及<a href="https://openai.com/index/sharing-ai-progress-in-mathematics/">OpenAI放出七百多个问题证明过程(2026.10.06)</a>后，<a href="https://zhuanlan.zhihu.com/p/2092951054761645144">丘成桐紧急成立新数学中心(2026.10.11)</a>，承认自己误判了AI的能力，并且说OpenAI不给咱们用，咱们要搞自己的。</p>
+<p>这两次，OpenAI依然选择了GitHub发布。和2025年夏天无人问津（仅439个star）的<a href="https://github.com/aw31/openai-imo-2025-proofs">IMO金牌发布仓库</a>不同，这俩已经分别收获了2.1k和14.9k个星星。</p>
+<p>对于那几百个问题，<a href="https://galoisrepresentations.org/2026/10/08/a-brief-digest-of-some-new-openai-results/">数学家Frank Calegari两天后就写了一下科普和自己的看法(2026.10.08)</a>，可谓勤政。值得一读。</p>
+<p>我承认我也没想到大语言模型在数学上进步会如此之快。因为缺少大学难度的数学benchmark，所以在AI突破中学竞赛后，没有合适的考试题能测出AI能力的变化。中学竞赛的AIME，在2026年初可以被9B的Qwen3.5打到九十多分；中学竞赛最难的IMO，到2026年初已经有五六个大模型宣布拿下金牌；然而，大学数学并没有合适的benchmark，普特南竞赛并不流行，那似乎只能用埃尔德什、希尔伯特、克雷研究所的问题当benchmark了。这就像当年高斯的老师把领域里最难的问题当成作业留给高斯一样。</p>
+<h1 id="斗争与承诺"><a href="#斗争与承诺" class="headerlink" title="斗争与承诺"></a>斗争与承诺</h1><p>OpenAI草率地放出几百个问题，引发数学家震怒。<a href="https://www.ahmath.org/statements">AHM发起反击，陶哲轩转发表示支持(2026.10.07)</a>。</p>
+<p>我觉得OpenAI做得是有些过分，至少应该</p>
+<ol>
+<li>集齐所有Lean</li>
+<li>让GPT详细读一遍证明</li>
+</ol>
+<p>当然，OpenAI也有值得夸赞的地方，比如：</p>
+<ol>
+<li>用GitHub发布，<a href="https://github.com/openai/math/blob/main/history.md">承诺会保留所有修改历史</a>（不过，就算OpenAI不承诺，Git也会保留所有修改历史）。</li>
+<li>没有先在小圈子内获得一致认同（小圈子是最可怕的事情，隔阂、误解均来自于此）</li>
+</ol>
+<h1 id="尚未"><a href="#尚未" class="headerlink" title="尚未"></a>尚未</h1><p>长期来看，我觉得事情没有那么乐观。克雷七问题中最难的黎曼猜想和P&#x3D;NP，我认为几年之内很难被攻克。就算到2096年，GPT-96也未必能攻克黎曼猜想。</p>
+]]></content>
+      <categories>
+        <category>2026</category>
+        <category>2026-10</category>
+      </categories>
+      <tags>
+        <tag>AI</tag>
+        <tag>THINK</tag>
+        <tag>math</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>【支持耿同学】八种学术造假方法及其破解之道</title>
     <url>/2026/05/29/Scientific_Misconduct_and_Its_Deficits/</url>
     <content><![CDATA[<p>2026年5月29日，听闻耿同学抖音被举报成功，永久限流。我非常生气，遂作此文。我只是一个普通学生，我能做的就这些。</p>
@@ -326,8 +357,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -448,8 +479,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -473,8 +504,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -505,8 +536,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>physics</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -695,8 +726,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -771,8 +802,8 @@
         <category>2025-12</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -1075,8 +1106,8 @@
         <category>2025-06</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -1352,7 +1383,7 @@
     <url>/2025/05/22/Gemini_Student_Verification/</url>
     <content><![CDATA[<h1 id="Gemini"><a href="#Gemini" class="headerlink" title="Gemini"></a>Gemini</h1><p>今天终于成功进行了 Gemini 的学生认证并注册了 Claude，激动的心情不亚于昔日成功注册 ChatGPT 3.5 的会员（2022年12月）和成功认证 GitHub Copilot 的学生身份（2023春）。这篇博客记录了遇到的困难和解决方式。</p>
 <hr>
-<p>5月7日，我听说了Gemini给美国学生免费发放16个月会员的事，<a href="https://blog.google/products/gemini/google-one-ai-premium-students-free/">报道</a>见此。但是，我的两个谷歌账号(<a href="mailto:&#49;&#49;&#48;&#57;&#55;&#51;&#x34;&#x38;&#x34;&#x34;&#97;&#x40;&#103;&#x6d;&#x61;&#105;&#108;&#46;&#x63;&#111;&#109;">&#49;&#49;&#48;&#57;&#55;&#51;&#x34;&#x38;&#x34;&#x34;&#97;&#x40;&#103;&#x6d;&#x61;&#105;&#108;&#46;&#x63;&#111;&#109;</a>和<a href="mailto:&#x62;&#114;&#117;&#x63;&#x65;&#46;&#x79;&#x69;&#x78;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#64;&#x67;&#109;&#x61;&#105;&#x6c;&#46;&#99;&#x6f;&#109;">&#x62;&#114;&#117;&#x63;&#x65;&#46;&#x79;&#x69;&#x78;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#64;&#x67;&#109;&#x61;&#105;&#x6c;&#46;&#99;&#x6f;&#109;</a>)均无法完成学生认证，显示“This account is not eligible for the Google One AI Premium plan”。我当时要忙别的事，便放下了。</p>
+<p>5月7日，我听说了Gemini给美国学生免费发放16个月会员的事，<a href="https://blog.google/products/gemini/google-one-ai-premium-students-free/">报道</a>见此。但是，我的两个谷歌账号(<a href="mailto:&#49;&#49;&#48;&#57;&#55;&#51;&#52;&#x38;&#52;&#52;&#x61;&#64;&#103;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;">&#49;&#49;&#48;&#57;&#55;&#51;&#52;&#x38;&#52;&#52;&#x61;&#64;&#103;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;</a>和<a href="mailto:&#98;&#x72;&#x75;&#x63;&#x65;&#x2e;&#x79;&#105;&#120;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#x40;&#x67;&#109;&#x61;&#105;&#108;&#46;&#99;&#111;&#x6d;">&#98;&#x72;&#x75;&#x63;&#x65;&#x2e;&#x79;&#105;&#120;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#x40;&#x67;&#109;&#x61;&#105;&#108;&#46;&#99;&#111;&#x6d;</a>)均无法完成学生认证，显示“This account is not eligible for the Google One AI Premium plan”。我当时要忙别的事，便放下了。</p>
 <hr>
 <p>5月21日，我又想起此事，尝试了如下方法：</p>
 <ol>
@@ -1418,8 +1449,8 @@
       </categories>
       <tags>
         <tag>fun</tag>
-        <tag>THINK</tag>
         <tag>physics</tag>
+        <tag>THINK</tag>
         <tag>video game</tag>
         <tag>BCI</tag>
       </tags>
@@ -1475,8 +1506,8 @@
       </categories>
       <tags>
         <tag>socialism</tag>
-        <tag>nationalism</tag>
         <tag>THINK</tag>
+        <tag>nationalism</tag>
       </tags>
   </entry>
   <entry>
@@ -1505,8 +1536,8 @@
         <category>2025-04</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
         <tag>language</tag>
       </tags>
   </entry>
@@ -1722,8 +1753,8 @@
         <category>2025-03</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -1751,8 +1782,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -1947,8 +1978,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>nationalism</tag>
         <tag>THINK</tag>
+        <tag>nationalism</tag>
       </tags>
   </entry>
   <entry>
@@ -2505,8 +2536,8 @@
         <category>2025-01</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>physics</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -2557,8 +2588,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>nationalism</tag>
         <tag>THINK</tag>
+        <tag>nationalism</tag>
         <tag>language</tag>
       </tags>
   </entry>
@@ -3385,9 +3416,9 @@
         <category>2024-10</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>physics</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -3427,8 +3458,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -3458,8 +3489,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>socialism</tag>
         <tag>AI</tag>
+        <tag>socialism</tag>
       </tags>
   </entry>
   <entry>
@@ -3476,8 +3507,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -3491,8 +3522,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -3568,8 +3599,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -3836,8 +3867,8 @@
         <category>2024-08</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -4605,8 +4636,8 @@
         <category>2024-04</category>
       </categories>
       <tags>
-        <tag>THINK</tag>
         <tag>AI</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -8237,22 +8268,6 @@
       </tags>
   </entry>
   <entry>
-    <title>相见欢·南城</title>
-    <url>/2023/06/22/The_Southern_City/</url>
-    <content><![CDATA[<p>无言独往南城，忆重重。</p>
-<p>旧语旧言旧梦旧相诚。</p>
-<p>人相对，心相醉，会相逢。</p>
-<p>笑看杨花飞柳嫁西风。</p>
-]]></content>
-      <categories>
-        <category>2023</category>
-        <category>2023-06</category>
-      </categories>
-      <tags>
-        <tag>poem</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>The Southern Town</title>
     <url>/2023/06/22/The_Southern_Town/</url>
     <content><![CDATA[<p>Silently I wander to the southern town, remembering the past so profound.</p>
@@ -8279,6 +8294,22 @@
       <tags>
         <tag>poem</tag>
         <tag>translation</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>相见欢·南城</title>
+    <url>/2023/06/22/The_Southern_City/</url>
+    <content><![CDATA[<p>无言独往南城，忆重重。</p>
+<p>旧语旧言旧梦旧相诚。</p>
+<p>人相对，心相醉，会相逢。</p>
+<p>笑看杨花飞柳嫁西风。</p>
+]]></content>
+      <categories>
+        <category>2023</category>
+        <category>2023-06</category>
+      </categories>
+      <tags>
+        <tag>poem</tag>
       </tags>
   </entry>
   <entry>
@@ -8333,8 +8364,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>socialism</tag>
         <tag>physics</tag>
+        <tag>socialism</tag>
         <tag>family</tag>
         <tag>movie</tag>
       </tags>
@@ -9888,8 +9919,8 @@
         <tag>fun</tag>
         <tag>science</tag>
         <tag>love</tag>
-        <tag>romance</tag>
         <tag>physics</tag>
+        <tag>romance</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -9931,8 +9962,8 @@
         <tag>fun</tag>
         <tag>science</tag>
         <tag>love</tag>
-        <tag>romance</tag>
         <tag>physics</tag>
+        <tag>romance</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -10198,8 +10229,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>romance</tag>
         <tag>physics</tag>
+        <tag>romance</tag>
         <tag>biology</tag>
       </tags>
   </entry>
@@ -11041,6 +11072,22 @@
       </tags>
   </entry>
   <entry>
+    <title>用高中生能看懂的话解释什么是灌水</title>
+    <url>/2022/09/09/Explain_Scientific_Water_to_High_School_Students/</url>
+    <content><![CDATA[<h2 id="灌水"><a href="#灌水" class="headerlink" title="灌水"></a>灌水</h2><p>定义：灌水的方法是如此之多，以至于我很难给灌水下一个定义。下文中我介绍我经常遇到的两种灌水方式。</p>
+<p>方法一：用一些云里雾里的话，加上一些云里雾里的图，掩盖不好的实验结果，呈现好的实验结果</p>
+<p>方法二：在正文中，把自己的东西说成一个很nb的东西，但是当你到附录或补充材料里去看它的细节时，发现这个东西压根不像正文里说的那样。</p>
+<p>有好几次，这两种灌水论文浪费了我n个小时的时间。我花了n个小时，去看那些云里雾里的话和云里雾里的图，然后最后发现这篇文章完全是无用的，是一坨屎。(This paper is totally useless, just a piece of shit.)</p>
+]]></content>
+      <categories>
+        <category>2022</category>
+        <category>2022-09</category>
+      </categories>
+      <tags>
+        <tag>scientific misconduct</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>用高中生能看懂的话解释什么是学术造假</title>
     <url>/2022/09/09/Explain_Scientific_Fraud_to_High_School_Students/</url>
     <content><![CDATA[<h1 id="用高中生能看懂的话解释什么是学术造假"><a href="#用高中生能看懂的话解释什么是学术造假" class="headerlink" title="用高中生能看懂的话解释什么是学术造假"></a>用高中生能看懂的话解释什么是学术造假</h1><p>引子：每个人都应该恨学术造假，无论他是不是科研工作者。原因会在本文的后半部分揭晓。</p>
@@ -11104,22 +11151,6 @@
 </ul>
 </li>
 </ul>
-]]></content>
-      <categories>
-        <category>2022</category>
-        <category>2022-09</category>
-      </categories>
-      <tags>
-        <tag>scientific misconduct</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>用高中生能看懂的话解释什么是灌水</title>
-    <url>/2022/09/09/Explain_Scientific_Water_to_High_School_Students/</url>
-    <content><![CDATA[<h2 id="灌水"><a href="#灌水" class="headerlink" title="灌水"></a>灌水</h2><p>定义：灌水的方法是如此之多，以至于我很难给灌水下一个定义。下文中我介绍我经常遇到的两种灌水方式。</p>
-<p>方法一：用一些云里雾里的话，加上一些云里雾里的图，掩盖不好的实验结果，呈现好的实验结果</p>
-<p>方法二：在正文中，把自己的东西说成一个很nb的东西，但是当你到附录或补充材料里去看它的细节时，发现这个东西压根不像正文里说的那样。</p>
-<p>有好几次，这两种灌水论文浪费了我n个小时的时间。我花了n个小时，去看那些云里雾里的话和云里雾里的图，然后最后发现这篇文章完全是无用的，是一坨屎。(This paper is totally useless, just a piece of shit.)</p>
 ]]></content>
       <categories>
         <category>2022</category>
@@ -14264,8 +14295,8 @@
       </categories>
       <tags>
         <tag>basketball</tag>
-        <tag>nationalism</tag>
         <tag>madness</tag>
+        <tag>nationalism</tag>
       </tags>
   </entry>
   <entry>
