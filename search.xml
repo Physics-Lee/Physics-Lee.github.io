@@ -26,8 +26,8 @@
         <category>2026-10</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -357,8 +357,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -479,8 +479,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -504,8 +504,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -536,8 +536,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>physics</tag>
         <tag>THINK</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -726,8 +726,8 @@
         <category>2026-03</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -802,8 +802,8 @@
         <category>2025-12</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -918,8 +918,8 @@
       </categories>
       <tags>
         <tag>fun</tag>
-        <tag>physics</tag>
         <tag>AI</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -1106,8 +1106,8 @@
         <category>2025-06</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -1383,7 +1383,7 @@
     <url>/2025/05/22/Gemini_Student_Verification/</url>
     <content><![CDATA[<h1 id="Gemini"><a href="#Gemini" class="headerlink" title="Gemini"></a>Gemini</h1><p>今天终于成功进行了 Gemini 的学生认证并注册了 Claude，激动的心情不亚于昔日成功注册 ChatGPT 3.5 的会员（2022年12月）和成功认证 GitHub Copilot 的学生身份（2023春）。这篇博客记录了遇到的困难和解决方式。</p>
 <hr>
-<p>5月7日，我听说了Gemini给美国学生免费发放16个月会员的事，<a href="https://blog.google/products/gemini/google-one-ai-premium-students-free/">报道</a>见此。但是，我的两个谷歌账号(<a href="mailto:&#49;&#49;&#48;&#57;&#55;&#51;&#52;&#x38;&#52;&#52;&#x61;&#64;&#103;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;">&#49;&#49;&#48;&#57;&#55;&#51;&#52;&#x38;&#52;&#52;&#x61;&#64;&#103;&#x6d;&#97;&#x69;&#x6c;&#x2e;&#99;&#111;&#109;</a>和<a href="mailto:&#98;&#x72;&#x75;&#x63;&#x65;&#x2e;&#x79;&#105;&#120;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#x40;&#x67;&#109;&#x61;&#105;&#108;&#46;&#99;&#111;&#x6d;">&#98;&#x72;&#x75;&#x63;&#x65;&#x2e;&#x79;&#105;&#120;&#117;&#97;&#110;&#x2e;&#x6c;&#x69;&#x40;&#x67;&#109;&#x61;&#105;&#108;&#46;&#99;&#111;&#x6d;</a>)均无法完成学生认证，显示“This account is not eligible for the Google One AI Premium plan”。我当时要忙别的事，便放下了。</p>
+<p>5月7日，我听说了Gemini给美国学生免费发放16个月会员的事，<a href="https://blog.google/products/gemini/google-one-ai-premium-students-free/">报道</a>见此。但是，我的两个谷歌账号(<a href="mailto:&#x31;&#x31;&#x30;&#x39;&#55;&#x33;&#x34;&#56;&#52;&#52;&#x61;&#x40;&#x67;&#x6d;&#x61;&#x69;&#108;&#46;&#99;&#x6f;&#109;">&#x31;&#x31;&#x30;&#x39;&#55;&#x33;&#x34;&#56;&#52;&#52;&#x61;&#x40;&#x67;&#x6d;&#x61;&#x69;&#108;&#46;&#99;&#x6f;&#109;</a>和<a href="mailto:&#98;&#114;&#117;&#99;&#101;&#x2e;&#121;&#105;&#120;&#x75;&#97;&#x6e;&#46;&#108;&#x69;&#64;&#103;&#109;&#x61;&#x69;&#108;&#46;&#x63;&#111;&#109;">&#98;&#114;&#117;&#99;&#101;&#x2e;&#121;&#105;&#120;&#x75;&#97;&#x6e;&#46;&#108;&#x69;&#64;&#103;&#109;&#x61;&#x69;&#108;&#46;&#x63;&#111;&#109;</a>)均无法完成学生认证，显示“This account is not eligible for the Google One AI Premium plan”。我当时要忙别的事，便放下了。</p>
 <hr>
 <p>5月21日，我又想起此事，尝试了如下方法：</p>
 <ol>
@@ -1449,8 +1449,8 @@
       </categories>
       <tags>
         <tag>fun</tag>
-        <tag>physics</tag>
         <tag>THINK</tag>
+        <tag>physics</tag>
         <tag>video game</tag>
         <tag>BCI</tag>
       </tags>
@@ -1506,8 +1506,8 @@
       </categories>
       <tags>
         <tag>socialism</tag>
-        <tag>THINK</tag>
         <tag>nationalism</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -1536,8 +1536,8 @@
         <category>2025-04</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
         <tag>language</tag>
       </tags>
   </entry>
@@ -1637,9 +1637,9 @@
         <category>2025-04</category>
       </categories>
       <tags>
+        <tag>romance</tag>
         <tag>fun</tag>
         <tag>love</tag>
-        <tag>romance</tag>
       </tags>
   </entry>
   <entry>
@@ -1712,8 +1712,8 @@
         <category>2025-03</category>
       </categories>
       <tags>
-        <tag>physics</tag>
         <tag>AI</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -1753,8 +1753,8 @@
         <category>2025-03</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -1782,8 +1782,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -1978,8 +1978,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>THINK</tag>
         <tag>nationalism</tag>
+        <tag>THINK</tag>
       </tags>
   </entry>
   <entry>
@@ -2536,8 +2536,8 @@
         <category>2025-01</category>
       </categories>
       <tags>
-        <tag>physics</tag>
         <tag>THINK</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -2565,8 +2565,8 @@
         <category>2025-01</category>
       </categories>
       <tags>
-        <tag>love</tag>
         <tag>romance</tag>
+        <tag>love</tag>
         <tag>madness</tag>
         <tag>THINK</tag>
         <tag>USTC</tag>
@@ -2588,8 +2588,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>THINK</tag>
         <tag>nationalism</tag>
+        <tag>THINK</tag>
         <tag>language</tag>
       </tags>
   </entry>
@@ -3416,9 +3416,9 @@
         <category>2024-10</category>
       </categories>
       <tags>
-        <tag>physics</tag>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -3458,8 +3458,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -3489,8 +3489,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>socialism</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -3507,8 +3507,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -3522,8 +3522,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -3599,8 +3599,8 @@
         <category>2024-09</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -3867,8 +3867,8 @@
         <category>2024-08</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -4283,8 +4283,8 @@
         <category>2024-05</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
       </tags>
   </entry>
   <entry>
@@ -4427,13 +4427,13 @@
 <blockquote>
 <p>therefore, thus</p>
 </blockquote>
-<h2 id="Change-the-Sentence-Style"><a href="#Change-the-Sentence-Style" class="headerlink" title="Change the Sentence Style"></a>Change the Sentence Style</h2><p>Just do it, you don’t need to recite some stupid sentences.</p>
+<h2 id="Change-the-Sentence-Style"><a href="#Change-the-Sentence-Style" class="headerlink" title="Change the Sentence Style"></a>Change the Sentence Style</h2><p>Just do it. You don’t need to recite some stupid sentences.f</p>
 <h1 id="Feed-back-in-Writing"><a href="#Feed-back-in-Writing" class="headerlink" title="Feed-back in Writing"></a>Feed-back in Writing</h1><h2 id="Past-Wrong-Impressions"><a href="#Past-Wrong-Impressions" class="headerlink" title="Past Wrong Impressions"></a>Past Wrong Impressions</h2><ul>
 <li>Pay attention to the singular and plural forms of nouns. <strong>Range: “Power companies” &gt; “The power companies” &gt; “The power company”</strong><ul>
 <li>“Power companies”, similar to “Humanity”, “Men” and “Electricity”</li>
 <li>Pay close attention! What your middle school teachers said is wrong!!!</li>
 <li>Sitting in a classroom and listening to a teacher is a kind of learning, while going out of school and taking part-time jobs is another.</li>
-<li><strong>P.S.: If general, use the, while If specific, do not use the; If broader, use the, while if narrow, do not use the; For a large set, use the, while for a small set, do not use the.</strong></li>
+<li><strong>P.S.: If general, do not use the, while If specific, do use the; If broader, do not use the, while if narrow, do use the; For a large set, do not use the, while for a small set, do use the.</strong></li>
 </ul>
 </li>
 <li>,<ul>
@@ -4446,24 +4446,22 @@
 <li>I liked to play basketball when I was 18</li>
 </ul>
 </li>
-<li>P.S.: If short, do not use commas, while if long, use commas.</li>
+<li><strong>P.S.: When “and” joins two complete sentences, if they are short, do not use commas, while if they are long, use commas.</strong></li>
 </ul>
 </li>
+<li>Is this sentence <strong>grammatically</strong> correct? Not “<strong>grammarly</strong> “</li>
 </ul>
 <h2 id="Formal-Writing"><a href="#Formal-Writing" class="headerlink" title="Formal Writing"></a>Formal Writing</h2><ul>
 <li><p>avoid abbreviations</p>
 <ul>
 <li>like “ad”</li>
 <li>avoid “don’t”, use “do not”</li>
-<li>avoid “can’t”, use “can not”</li>
+<li>avoid “can’t”, use “cannot”</li>
 </ul>
 </li>
-<li><p>avoid simple verbs</p>
-<ul>
-<li>like “let”</li>
-</ul>
+<li><p>avoid simple verb, like “let”.</p>
 </li>
-<li><p>(): use commas instead of ()</p>
+<li><p>(): use commas instead of ().</p>
 </li>
 </ul>
 <h2 id="Natural-Writing"><a href="#Natural-Writing" class="headerlink" title="Natural Writing"></a>Natural Writing</h2><ul>
@@ -4485,54 +4483,57 @@
 </li>
 </ul>
 </li>
-<li><p>rebuts: use “<strong>The man rebuts each of the three reasons in turn.</strong>“ instead of “The man rebuts two reasons one by one.”</p>
+<li><p>rebuts: use “<strong>The man rebuts each of the two reasons in turn.</strong>“ instead of “The man rebuts two reasons one by one.”</p>
 </li>
 </ul>
-<h2 id="Eg"><a href="#Eg" class="headerlink" title="Eg"></a>Eg</h2><blockquote>
+<h2 id="Example"><a href="#Example" class="headerlink" title="Example"></a>Example</h2><blockquote>
 <p>Although I understand Paul’s point, I agree more with Claire. Preserving cultural heritage is important, but the healthcare of citizens should be at the highest priority. If citizens cannot live healthy and happy lives, they will not have the inclination to enjoy music, theater, dance, or visual arts. Nowadays, junk foods have become unprecedentedly common. Therefore, I recommend that the government build more public fitness facilities, like playgrounds and gyms. Moreover, the government should train more skilled physical education teachers to provide a higher quality of physical education to children and teenagers. Thus, the next generation will have stronger bodies. As for the development of the arts, the government can encourage commercial leaders to invest in them, which is a common practice in capitalism.</p>
 </blockquote>
 <h1 id="Feed-back-in-Speaking"><a href="#Feed-back-in-Speaking" class="headerlink" title="Feed-back in Speaking"></a>Feed-back in Speaking</h1><h2 id="Just-Need-More-Practice"><a href="#Just-Need-More-Practice" class="headerlink" title="Just Need More Practice"></a>Just Need More Practice</h2><ul>
 <li><strong>Speak loudly!</strong></li>
-<li><strong>Pay attention to pronunciations.</strong> (sometimes just speak a little slowly)<ul>
-<li>hwy and Jasmine are right. I should not be too proud of myself.</li>
-<li>Controllability</li>
-<li>Circumstances</li>
+<li><strong>Pay attention to pronunciation.</strong> (sometimes just speak a little more slowly)<ul>
+<li>Weiyi He and Jasmine are right. I should not be too proud of myself. I cannot pronounce “Controllability” and “Circumstances” very well, in March 2024.</li>
 </ul>
 </li>
 <li><strong>Pay attention to tense</strong><ul>
-<li>may not have gone high school</li>
+<li>I may not have gone to high school</li>
 <li>I really miss her, instead of “I am really missing her”</li>
 </ul>
 </li>
-<li><strong>Pay attention to the singular and plural forms of nouns: same as above.</strong><ul>
+<li><strong>Pay attention to the singular and plural forms of nouns</strong><ul>
 <li>push-ups, instead of push-up or the push-up</li>
 </ul>
 </li>
 <li><strong>Pay attention to third person singular.</strong><ul>
-<li>“uses”</li>
+<li>“she uses”</li>
 </ul>
 </li>
 </ul>
 <h2 id="Natural-Speaking"><a href="#Natural-Speaking" class="headerlink" title="Natural Speaking"></a>Natural Speaking</h2><ul>
-<li>He or she<ul>
+<li><p>He or she</p>
+<ul>
 <li>Awkward, just say a child.</li>
 </ul>
 </li>
-<li>believe<ul>
+<li><p>believe</p>
+<ul>
 <li>I believe in her, and she believes in me.</li>
 <li>I believe that she won’t betray me, and she believes that I won’t betray her.</li>
 </ul>
 </li>
-<li>natural<ul>
+<li><p>natural</p>
+<ul>
 <li>working out makes my body stronger</li>
 </ul>
 </li>
+<li><p>using nouns instead of pronouns</p>
+<ul>
+<li>“One place I often go is the gym”, instead of “this place is the gym”.</li>
 </ul>
-<h2 id="Skills"><a href="#Skills" class="headerlink" title="Skills"></a>Skills</h2><ul>
-<li><strong>using nouns instead of pronouns</strong><ul>
-<li>One place I often go is the gym, instead of this place is the gym.</li>
-<li>You can use this skill to spend more time!!!</li>
-</ul>
+</li>
+<li><p>Use in March 2024, rather than in the March of 2024.</p>
+</li>
+<li><p>in the spring of 2024, instead of in spring 2024</p>
 </li>
 </ul>
 <h1 id="Useful-Links"><a href="#Useful-Links" class="headerlink" title="Useful Links"></a>Useful Links</h1><ul>
@@ -4636,8 +4637,8 @@
         <category>2024-04</category>
       </categories>
       <tags>
-        <tag>AI</tag>
         <tag>THINK</tag>
+        <tag>AI</tag>
       </tags>
   </entry>
   <entry>
@@ -5075,8 +5076,8 @@
       </categories>
       <tags>
         <tag>fun</tag>
-        <tag>physics</tag>
         <tag>AI</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -6388,8 +6389,8 @@
         <category>2023-11</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>romance</tag>
+        <tag>fun</tag>
         <tag>biology</tag>
         <tag>break cognitive limits</tag>
       </tags>
@@ -7677,9 +7678,9 @@
         <category>2023-08</category>
       </categories>
       <tags>
+        <tag>romance</tag>
         <tag>science</tag>
         <tag>love</tag>
-        <tag>romance</tag>
         <tag>biology</tag>
         <tag>family</tag>
       </tags>
@@ -8056,8 +8057,8 @@
         <category>2023-07</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>statistics</tag>
       </tags>
   </entry>
@@ -8087,32 +8088,6 @@
         <tag>physics</tag>
         <tag>history</tag>
         <tag>biography</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>杨振宁回忆鸦片</title>
-    <url>/2023/07/08/CN-Yang_Recalls_Opium/</url>
-    <content><![CDATA[<blockquote>
-<p>1922年我出生在合肥，我母亲就曾经裹过小脚，家里面有客人来，还要摆出来一个鸦片烟枪</p>
-</blockquote>
-<p><a href="https://www.163.com/dy/article/FQ9KBF4U0532JGI6.html">出处</a></p>
-<p>草，这是近期最<strong>突破我认知</strong>的事情了——我之前是知道晚清和民国时抽鸦片的中国人很多，<strong>但是我以为抽鸦片都得偷偷摸摸抽，没想到竟然成了一种“礼节”！</strong></p>
-<p>太傻逼了。</p>
-<p>不妨思考一下，<strong>当今社会还有哪些“礼节”和抽鸦片一样傻逼呢？</strong></p>
-<hr>
-<p>GPT-4对本文最后一个问题的回答：看<a href="https://chat.openai.com/share/42b79b86-7e3e-496c-8a96-325dd8e05755">这里</a>。（若失效请点击<a href="https://physics-lee.github.io/2023/07/08/CN-Yang_Recalls_Opium/Opium_Etiquette.pdf">此处</a>）</p>
-<p>New Bing对本文最后一个问题的回答：<a href="/2023/07/08/CN-Yang_Recalls_Opium/New_Bing.png" title="New_Bing.png">New_Bing.png</a></p>
-<p>Bard对本文最后一个问题的回答：<a href="/2023/07/08/CN-Yang_Recalls_Opium/Bard.png" title="Bard.png">Bard.png</a></p>
-]]></content>
-      <categories>
-        <category>2023</category>
-        <category>2023-07</category>
-      </categories>
-      <tags>
-        <tag>history</tag>
-        <tag>biography</tag>
-        <tag>drug</tag>
-        <tag>break cognitive limits</tag>
       </tags>
   </entry>
   <entry>
@@ -8205,6 +8180,32 @@
       </tags>
   </entry>
   <entry>
+    <title>杨振宁回忆鸦片</title>
+    <url>/2023/07/08/CN-Yang_Recalls_Opium/</url>
+    <content><![CDATA[<blockquote>
+<p>1922年我出生在合肥，我母亲就曾经裹过小脚，家里面有客人来，还要摆出来一个鸦片烟枪</p>
+</blockquote>
+<p><a href="https://www.163.com/dy/article/FQ9KBF4U0532JGI6.html">出处</a></p>
+<p>草，这是近期最<strong>突破我认知</strong>的事情了——我之前是知道晚清和民国时抽鸦片的中国人很多，<strong>但是我以为抽鸦片都得偷偷摸摸抽，没想到竟然成了一种“礼节”！</strong></p>
+<p>太傻逼了。</p>
+<p>不妨思考一下，<strong>当今社会还有哪些“礼节”和抽鸦片一样傻逼呢？</strong></p>
+<hr>
+<p>GPT-4对本文最后一个问题的回答：看<a href="https://chat.openai.com/share/42b79b86-7e3e-496c-8a96-325dd8e05755">这里</a>。（若失效请点击<a href="https://physics-lee.github.io/2023/07/08/CN-Yang_Recalls_Opium/Opium_Etiquette.pdf">此处</a>）</p>
+<p>New Bing对本文最后一个问题的回答：<a href="/2023/07/08/CN-Yang_Recalls_Opium/New_Bing.png" title="New_Bing.png">New_Bing.png</a></p>
+<p>Bard对本文最后一个问题的回答：<a href="/2023/07/08/CN-Yang_Recalls_Opium/Bard.png" title="Bard.png">Bard.png</a></p>
+]]></content>
+      <categories>
+        <category>2023</category>
+        <category>2023-07</category>
+      </categories>
+      <tags>
+        <tag>history</tag>
+        <tag>biography</tag>
+        <tag>drug</tag>
+        <tag>break cognitive limits</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>南城一游</title>
     <url>/2023/06/30/Journey_to_the_Southern_City/</url>
     <content><![CDATA[<p>南城一游。</p>
@@ -8268,6 +8269,22 @@
       </tags>
   </entry>
   <entry>
+    <title>相见欢·南城</title>
+    <url>/2023/06/22/The_Southern_City/</url>
+    <content><![CDATA[<p>无言独往南城，忆重重。</p>
+<p>旧语旧言旧梦旧相诚。</p>
+<p>人相对，心相醉，会相逢。</p>
+<p>笑看杨花飞柳嫁西风。</p>
+]]></content>
+      <categories>
+        <category>2023</category>
+        <category>2023-06</category>
+      </categories>
+      <tags>
+        <tag>poem</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>The Southern Town</title>
     <url>/2023/06/22/The_Southern_Town/</url>
     <content><![CDATA[<p>Silently I wander to the southern town, remembering the past so profound.</p>
@@ -8294,22 +8311,6 @@
       <tags>
         <tag>poem</tag>
         <tag>translation</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>相见欢·南城</title>
-    <url>/2023/06/22/The_Southern_City/</url>
-    <content><![CDATA[<p>无言独往南城，忆重重。</p>
-<p>旧语旧言旧梦旧相诚。</p>
-<p>人相对，心相醉，会相逢。</p>
-<p>笑看杨花飞柳嫁西风。</p>
-]]></content>
-      <categories>
-        <category>2023</category>
-        <category>2023-06</category>
-      </categories>
-      <tags>
-        <tag>poem</tag>
       </tags>
   </entry>
   <entry>
@@ -8364,8 +8365,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>physics</tag>
         <tag>socialism</tag>
+        <tag>physics</tag>
         <tag>family</tag>
         <tag>movie</tag>
       </tags>
@@ -8388,8 +8389,8 @@
         <category>2023-06</category>
       </categories>
       <tags>
-        <tag>science</tag>
         <tag>romance</tag>
+        <tag>science</tag>
         <tag>biology</tag>
       </tags>
   </entry>
@@ -8505,8 +8506,8 @@
         <category>2023-06</category>
       </categories>
       <tags>
-        <tag>science</tag>
         <tag>romance</tag>
+        <tag>science</tag>
         <tag>socialism</tag>
         <tag>running</tag>
       </tags>
@@ -8914,8 +8915,8 @@
         <category>2023-04</category>
       </categories>
       <tags>
-        <tag>love</tag>
         <tag>romance</tag>
+        <tag>love</tag>
       </tags>
   </entry>
   <entry>
@@ -9702,8 +9703,8 @@
         <category>2023-02</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
       </tags>
   </entry>
   <entry>
@@ -9916,11 +9917,11 @@
         <category>2022-12</category>
       </categories>
       <tags>
-        <tag>fun</tag>
+        <tag>romance</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>love</tag>
         <tag>physics</tag>
-        <tag>romance</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -9959,11 +9960,11 @@
         <category>2022-12</category>
       </categories>
       <tags>
-        <tag>fun</tag>
+        <tag>romance</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>love</tag>
         <tag>physics</tag>
-        <tag>romance</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -10165,8 +10166,8 @@
         <category>2022-11</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>scientific misconduct</tag>
       </tags>
   </entry>
@@ -10228,9 +10229,9 @@
         <category>2022-11</category>
       </categories>
       <tags>
+        <tag>romance</tag>
         <tag>science</tag>
         <tag>physics</tag>
-        <tag>romance</tag>
         <tag>biology</tag>
       </tags>
   </entry>
@@ -10792,8 +10793,8 @@
       </categories>
       <tags>
         <tag>science</tag>
-        <tag>physics</tag>
         <tag>AI</tag>
+        <tag>physics</tag>
       </tags>
   </entry>
   <entry>
@@ -10885,8 +10886,8 @@
         <category>2022-10</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>math</tag>
       </tags>
   </entry>
@@ -11234,8 +11235,8 @@
         <category>2022-08</category>
       </categories>
       <tags>
-        <tag>statistics</tag>
         <tag>socialism</tag>
+        <tag>statistics</tag>
         <tag>capitalism</tag>
         <tag>history</tag>
         <tag>break cognitive limits</tag>
@@ -11475,8 +11476,8 @@
         <category>2022-08</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>senior high school</tag>
       </tags>
   </entry>
@@ -12595,8 +12596,8 @@
         <category>2022-07</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>statistics</tag>
         <tag>love</tag>
       </tags>
@@ -13418,8 +13419,8 @@
         <category>2021-09</category>
       </categories>
       <tags>
-        <tag>love</tag>
         <tag>romance</tag>
+        <tag>love</tag>
         <tag>biography</tag>
       </tags>
   </entry>
@@ -13542,8 +13543,8 @@
         <category>2021-09</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>video game</tag>
       </tags>
   </entry>
@@ -14177,8 +14178,8 @@
         <category>2020-05</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
       </tags>
   </entry>
   <entry>
@@ -14461,8 +14462,8 @@
         <category>2018-08</category>
       </categories>
       <tags>
-        <tag>fun</tag>
         <tag>science</tag>
+        <tag>fun</tag>
         <tag>physics</tag>
       </tags>
   </entry>
