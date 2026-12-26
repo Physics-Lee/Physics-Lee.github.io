@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hans" data-search-site="spring">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全文搜索 | 春秋四书</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="search.css">
+<script src="search-data.js" defer></script>
+<script src="search.js" defer></script>
+</head>
+<body class="search-page">
+<main>
+<a class="search-back" href="index.html">春秋四书 · 年份目录</a>
+<h1>全文搜索</h1>
+<form class="search-form" action="search.html" method="get" role="search"><label for="search-query">关键词</label><div class="search-fields"><input id="search-query" name="q" type="search" placeholder="搜人名或原文，如 孔丘卒" maxlength="100" required><label class="search-sr-only" for="search-book">书目</label><select id="search-book" name="book"><option value="">全部四书</option><option value="0">春秋（含左氏本经文）</option><option value="1">左传</option><option value="2">公羊传</option><option value="3">谷梁传</option></select><button type="submit">搜索</button></div></form>
+<p class="search-note">支持简繁字，忽略标点和空格，在同一段内连续匹配。</p>
+<noscript><p>全文搜索需要启用 JavaScript。</p></noscript>
+<p id="search-status" class="search-status" role="status" data-empty="未找到匹配的段落。"></p>
+<ol id="search-results" class="search-results"></ol>
+<nav id="search-pagination" class="search-pagination" aria-label="搜索结果分页" hidden></nav>
+<p class="search-source"><a href="sources.html">来源与许可</a></p>
+</main>
+</body>
+</html>

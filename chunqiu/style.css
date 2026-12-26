@@ -1,0 +1,61 @@
+:root { color-scheme: light; --ink: #262521; --muted: #77736b; --line: #e6e2da; --paper: #fcfbf8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, "Microsoft YaHei", sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: .22em; }
+a:focus-visible, select:focus-visible { outline: 2px solid #767165; outline-offset: 4px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 1720px; margin: auto; padding: 24px 32px; border-bottom: 1px solid var(--line); }
+.home { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.year-title { margin: 0; font-size: 21px; font-weight: 500; letter-spacing: .06em; }
+.year-title small { display: block; margin-top: 5px; font-size: 12px; font-weight: 400; color: var(--muted); letter-spacing: .02em; }
+.year-nav { display: flex; align-items: center; gap: 18px; font-size: 13px; white-space: nowrap; }
+.disabled { color: #b8b4aa; }
+select { max-width: 165px; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 3px; padding: 7px 8px; font: inherit; }
+.texts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1720px; margin: auto; padding: 36px 12px 64px; align-items: start; }
+.book { min-width: 0; padding: 0 24px; }
+.book + .book { border-left: 1px solid var(--line); }
+.texts.continuation { display: block; max-width: 850px; }
+.continuation .book + .book { border-left: 0; border-top: 1px solid var(--line); padding-top: 24px; }
+.reading-jump { margin: 0 24px 24px; color: var(--muted); font-size: 14px; }
+.reading-jump a { text-decoration: underline; text-underline-offset: .22em; }
+.book h2 { margin: 0 0 22px; font-size: 14px; font-weight: 500; letter-spacing: .2em; color: var(--muted); }
+.book p { margin: 0 0 1.1em; font-family: "Noto Serif CJK TC", "Source Han Serif TC", "Songti SC", SimSun, serif; font-size: 17px; line-height: 1.95; overflow-wrap: anywhere; }
+footer { max-width: 1720px; margin: auto; padding: 24px 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+.catalog main, .sources main { max-width: 1000px; margin: auto; padding: 64px 32px; }
+.catalog h1, .sources h1 { font-size: 30px; font-weight: 500; letter-spacing: .1em; margin: 0 0 12px; }
+.sub { margin: 0 0 48px; color: var(--muted); font-size: 14px; }
+.reign { display: grid; grid-template-columns: 90px 1fr; gap: 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+.reign h2 { font-size: 16px; font-weight: 500; margin: 4px 0; }
+.year-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px 16px; }
+.year-link { padding: 5px 0; font-size: 14px; }
+.year-link span { display: block; font-size: 11px; color: var(--muted); margin-top: 4px; }
+.sources p, .sources li { font-size: 15px; line-height: 1.9; }
+.sources h2 { margin-top: 36px; font-size: 19px; font-weight: 500; }
+.sources a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 1000px) {
+  .texts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 0; }
+  .book:nth-child(3) { border-left: 0; }
+  .year-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .topbar { padding: 20px; flex-wrap: wrap; gap: 20px; }
+  .year-title { margin-left: auto; text-align: right; font-size: 20px; }
+  .year-nav { width: 100%; justify-content: space-between; }
+  .texts { display: block; padding: 28px 20px 20px; }
+  .reading-jump { margin-inline: 0; }
+  .book { padding: 0 0 24px; }
+  .book + .book { border-left: 0; border-top: 1px solid var(--line); padding-top: 24px; }
+  .book h2 { margin-bottom: 16px; }
+  .book p { font-size: 18px; }
+  .catalog main, .sources main { padding: 40px 20px; }
+  .reign { grid-template-columns: 1fr; gap: 12px; }
+  .year-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  footer { padding: 20px; }
+}
+@media print {
+  body { background: white; }
+  .home, .year-nav, .reading-jump, footer { display: none; }
+  .texts { display: block; }
+  .book + .book { border-left: 0; }
+  .book h2 { break-after: avoid; }
+}

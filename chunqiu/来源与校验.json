@@ -1,0 +1,434 @@
+[
+  {
+    "name": "春秋",
+    "source_title": "春秋經",
+    "download_date": "2026-10-09",
+    "encoding": "UTF-8",
+    "script": "保留维基文库原字形，不做简繁转换",
+    "chapters": [
+      {
+        "chapter": "隱公",
+        "year_headings": 11,
+        "paragraphs": 71,
+        "revision": 2184546,
+        "page": "春秋經/隱公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E9%9A%B1%E5%85%AC&oldid=2184546"
+      },
+      {
+        "chapter": "桓公",
+        "year_headings": 18,
+        "paragraphs": 89,
+        "revision": 2184579,
+        "page": "春秋經/桓公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E6%A1%93%E5%85%AC&oldid=2184579"
+      },
+      {
+        "chapter": "莊公",
+        "year_headings": 0,
+        "paragraphs": 142,
+        "revision": 2184394,
+        "page": "春秋經/莊公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E8%8E%8A%E5%85%AC&oldid=2184394"
+      },
+      {
+        "chapter": "閔公",
+        "year_headings": 2,
+        "paragraphs": 12,
+        "revision": 2184293,
+        "page": "春秋經/閔公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E9%96%94%E5%85%AC&oldid=2184293"
+      },
+      {
+        "chapter": "僖公",
+        "year_headings": 0,
+        "paragraphs": 33,
+        "revision": 2691889,
+        "page": "春秋經/僖公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E5%83%96%E5%85%AC&oldid=2691889"
+      },
+      {
+        "chapter": "文公",
+        "year_headings": 0,
+        "paragraphs": 18,
+        "revision": 5978344,
+        "page": "春秋經/文公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E6%96%87%E5%85%AC&oldid=5978344"
+      },
+      {
+        "chapter": "宣公",
+        "year_headings": 0,
+        "paragraphs": 26,
+        "revision": 5978347,
+        "page": "春秋經/宣公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E5%AE%A3%E5%85%AC&oldid=5978347"
+      },
+      {
+        "chapter": "成公",
+        "year_headings": 0,
+        "paragraphs": 18,
+        "revision": 9458629,
+        "page": "春秋經/成公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E6%88%90%E5%85%AC&oldid=9458629"
+      },
+      {
+        "chapter": "襄公",
+        "year_headings": 0,
+        "paragraphs": 31,
+        "revision": 5978350,
+        "page": "春秋經/襄公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E8%A5%84%E5%85%AC&oldid=5978350"
+      },
+      {
+        "chapter": "昭公",
+        "year_headings": 0,
+        "paragraphs": 32,
+        "revision": 5978358,
+        "page": "春秋經/昭公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E6%98%AD%E5%85%AC&oldid=5978358"
+      },
+      {
+        "chapter": "定公",
+        "year_headings": 0,
+        "paragraphs": 15,
+        "revision": 5978359,
+        "page": "春秋經/定公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E5%AE%9A%E5%85%AC&oldid=5978359"
+      },
+      {
+        "chapter": "哀公",
+        "year_headings": 14,
+        "paragraphs": 30,
+        "revision": 2620452,
+        "page": "春秋經/哀公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%B6%93/%E5%93%80%E5%85%AC&oldid=2620452"
+      }
+    ],
+    "paragraphs": 517,
+    "body_han_characters": 16651,
+    "body_sha256": "8ebe9ea95f93b58dfe7aee2fe629e62d2e259c8ad276b6c729edfeb3a861d5ec"
+  },
+  {
+    "name": "左传",
+    "source_title": "春秋左氏傳",
+    "download_date": "2026-10-09",
+    "encoding": "UTF-8",
+    "script": "保留维基文库原字形，不做简繁转换",
+    "chapters": [
+      {
+        "chapter": "隱公",
+        "year_headings": 11,
+        "paragraphs": 176,
+        "revision": 2675995,
+        "page": "春秋左氏傳/隱公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E9%9A%B1%E5%85%AC&oldid=2675995"
+      },
+      {
+        "chapter": "桓公",
+        "year_headings": 18,
+        "paragraphs": 195,
+        "revision": 9173756,
+        "page": "春秋左氏傳/桓公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%A1%93%E5%85%AC&oldid=9173756"
+      },
+      {
+        "chapter": "莊公",
+        "year_headings": 33,
+        "paragraphs": 267,
+        "revision": 9686138,
+        "page": "春秋左氏傳/莊公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%8E%8A%E5%85%AC&oldid=9686138"
+      },
+      {
+        "chapter": "閔公",
+        "year_headings": 2,
+        "paragraphs": 35,
+        "revision": 2675997,
+        "page": "春秋左氏傳/閔公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E9%96%94%E5%85%AC&oldid=2675997"
+      },
+      {
+        "chapter": "僖公",
+        "year_headings": 33,
+        "paragraphs": 467,
+        "revision": 10199429,
+        "page": "春秋左氏傳/僖公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC&oldid=10199429"
+      },
+      {
+        "chapter": "文公",
+        "year_headings": 18,
+        "paragraphs": 217,
+        "revision": 8993813,
+        "page": "春秋左氏傳/文公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%96%87%E5%85%AC&oldid=8993813"
+      },
+      {
+        "chapter": "宣公",
+        "year_headings": 18,
+        "paragraphs": 161,
+        "revision": 2676002,
+        "page": "春秋左氏傳/宣公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%AE%A3%E5%85%AC&oldid=2676002"
+      },
+      {
+        "chapter": "成公",
+        "year_headings": 18,
+        "paragraphs": 212,
+        "revision": 8764928,
+        "page": "春秋左氏傳/成公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%88%90%E5%85%AC&oldid=8764928"
+      },
+      {
+        "chapter": "襄公",
+        "year_headings": 31,
+        "paragraphs": 375,
+        "revision": 9172568,
+        "page": "春秋左氏傳/襄公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC&oldid=9172568"
+      },
+      {
+        "chapter": "昭公",
+        "year_headings": 33,
+        "paragraphs": 417,
+        "revision": 10445713,
+        "page": "春秋左氏傳/昭公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%98%AD%E5%85%AC&oldid=10445713"
+      },
+      {
+        "chapter": "定公",
+        "year_headings": 15,
+        "paragraphs": 141,
+        "revision": 2371915,
+        "page": "春秋左氏傳/定公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%AE%9A%E5%85%AC&oldid=2371915"
+      },
+      {
+        "chapter": "哀公",
+        "year_headings": 28,
+        "paragraphs": 188,
+        "revision": 7908334,
+        "page": "春秋左氏傳/哀公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%93%80%E5%85%AC&oldid=7908334"
+      }
+    ],
+    "paragraphs": 2851,
+    "body_han_characters": 195198,
+    "body_sha256": "76d69f51731d1098eef82f3a0c0db698310f316fe1d50a11feac5a054e455da8"
+  },
+  {
+    "name": "公羊传",
+    "source_title": "春秋公羊傳",
+    "download_date": "2026-10-09",
+    "encoding": "UTF-8",
+    "script": "保留维基文库原字形，不做简繁转换",
+    "chapters": [
+      {
+        "chapter": "隱公",
+        "year_headings": 11,
+        "paragraphs": 68,
+        "revision": 2454699,
+        "page": "春秋公羊傳/隱公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E9%9A%B1%E5%85%AC&oldid=2454699"
+      },
+      {
+        "chapter": "桓公",
+        "year_headings": 18,
+        "paragraphs": 101,
+        "revision": 2635680,
+        "page": "春秋公羊傳/桓公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E6%A1%93%E5%85%AC&oldid=2635680"
+      },
+      {
+        "chapter": "莊公",
+        "year_headings": 32,
+        "paragraphs": 169,
+        "revision": 2651011,
+        "page": "春秋公羊傳/莊公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E8%8E%8A%E5%85%AC&oldid=2651011"
+      },
+      {
+        "chapter": "閔公",
+        "year_headings": 2,
+        "paragraphs": 11,
+        "revision": 2636254,
+        "page": "春秋公羊傳/閔公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E9%96%94%E5%85%AC&oldid=2636254"
+      },
+      {
+        "chapter": "僖公",
+        "year_headings": 33,
+        "paragraphs": 206,
+        "revision": 2651012,
+        "page": "春秋公羊傳/僖公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E5%83%96%E5%85%AC&oldid=2651012"
+      },
+      {
+        "chapter": "文公",
+        "year_headings": 18,
+        "paragraphs": 159,
+        "revision": 2676069,
+        "page": "春秋公羊傳/文公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E6%96%87%E5%85%AC&oldid=2676069"
+      },
+      {
+        "chapter": "宣公",
+        "year_headings": 18,
+        "paragraphs": 140,
+        "revision": 8734726,
+        "page": "春秋公羊傳/宣公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E5%AE%A3%E5%85%AC&oldid=8734726"
+      },
+      {
+        "chapter": "成公",
+        "year_headings": 18,
+        "paragraphs": 178,
+        "revision": 2638208,
+        "page": "春秋公羊傳/成公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E6%88%90%E5%85%AC&oldid=2638208"
+      },
+      {
+        "chapter": "襄公",
+        "year_headings": 31,
+        "paragraphs": 262,
+        "revision": 2651013,
+        "page": "春秋公羊傳/襄公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E8%A5%84%E5%85%AC&oldid=2651013"
+      },
+      {
+        "chapter": "昭公",
+        "year_headings": 32,
+        "paragraphs": 230,
+        "revision": 2651845,
+        "page": "春秋公羊傳/昭公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E6%98%AD%E5%85%AC&oldid=2651845"
+      },
+      {
+        "chapter": "定公",
+        "year_headings": 15,
+        "paragraphs": 131,
+        "revision": 2638295,
+        "page": "春秋公羊傳/定公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E5%AE%9A%E5%85%AC&oldid=2638295"
+      },
+      {
+        "chapter": "哀公",
+        "year_headings": 14,
+        "paragraphs": 102,
+        "revision": 2638312,
+        "page": "春秋公羊傳/哀公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3/%E5%93%80%E5%85%AC&oldid=2638312"
+      }
+    ],
+    "paragraphs": 1757,
+    "body_han_characters": 43909,
+    "body_sha256": "d88f688e443e6c65cfb9171f65d4d5089e545e02b6b62ff63110ca73815dd07b"
+  },
+  {
+    "name": "穀梁传",
+    "source_title": "春秋穀梁傳",
+    "download_date": "2026-10-09",
+    "encoding": "UTF-8",
+    "script": "保留维基文库原字形，不做简繁转换",
+    "chapters": [
+      {
+        "chapter": "隱公",
+        "year_headings": 11,
+        "paragraphs": 76,
+        "revision": 1999666,
+        "page": "春秋穀梁傳/隱公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E9%9A%B1%E5%85%AC&oldid=1999666"
+      },
+      {
+        "chapter": "桓公",
+        "year_headings": 18,
+        "paragraphs": 116,
+        "revision": 2609733,
+        "page": "春秋穀梁傳/桓公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E6%A1%93%E5%85%AC&oldid=2609733"
+      },
+      {
+        "chapter": "莊公",
+        "year_headings": 32,
+        "paragraphs": 183,
+        "revision": 396551,
+        "page": "春秋穀梁傳/莊公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E8%8E%8A%E5%85%AC&oldid=396551"
+      },
+      {
+        "chapter": "閔公",
+        "year_headings": 2,
+        "paragraphs": 14,
+        "revision": 39273,
+        "page": "春秋穀梁傳/閔公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E9%96%94%E5%85%AC&oldid=39273"
+      },
+      {
+        "chapter": "僖公",
+        "year_headings": 33,
+        "paragraphs": 237,
+        "revision": 855478,
+        "page": "春秋穀梁傳/僖公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E5%83%96%E5%85%AC&oldid=855478"
+      },
+      {
+        "chapter": "文公",
+        "year_headings": 18,
+        "paragraphs": 165,
+        "revision": 39271,
+        "page": "春秋穀梁傳/文公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E6%96%87%E5%85%AC&oldid=39271"
+      },
+      {
+        "chapter": "宣公",
+        "year_headings": 18,
+        "paragraphs": 145,
+        "revision": 39265,
+        "page": "春秋穀梁傳/宣公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E5%AE%A3%E5%85%AC&oldid=39265"
+      },
+      {
+        "chapter": "成公",
+        "year_headings": 18,
+        "paragraphs": 176,
+        "revision": 855477,
+        "page": "春秋穀梁傳/成公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E6%88%90%E5%85%AC&oldid=855477"
+      },
+      {
+        "chapter": "襄公",
+        "year_headings": 31,
+        "paragraphs": 269,
+        "revision": 39269,
+        "page": "春秋穀梁傳/襄公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E8%A5%84%E5%85%AC&oldid=39269"
+      },
+      {
+        "chapter": "昭公",
+        "year_headings": 32,
+        "paragraphs": 228,
+        "revision": 855479,
+        "page": "春秋穀梁傳/昭公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E6%98%AD%E5%85%AC&oldid=855479"
+      },
+      {
+        "chapter": "定公",
+        "year_headings": 15,
+        "paragraphs": 134,
+        "revision": 39267,
+        "page": "春秋穀梁傳/定公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E5%AE%9A%E5%85%AC&oldid=39267"
+      },
+      {
+        "chapter": "哀公",
+        "year_headings": 14,
+        "paragraphs": 106,
+        "revision": 39266,
+        "page": "春秋穀梁傳/哀公",
+        "url": "https://zh.wikisource.org/w/index.php?title=%E6%98%A5%E7%A7%8B%E7%A9%80%E6%A2%81%E5%82%B3/%E5%93%80%E5%85%AC&oldid=39266"
+      }
+    ],
+    "paragraphs": 1849,
+    "body_han_characters": 40834,
+    "body_sha256": "1cc87b917714f6bdf5f097cf4f738a83f1ca643fc55916fadddb8b9abf12118e"
+  }
+]
