@@ -49,6 +49,17 @@ h3 a{color:var(--ink)}
 .read:hover{text-decoration:none;border-color:currentColor}
 #none{text-align:center;padding:32px 0 60px}
 footer{border-top:1px solid var(--line);padding:24px 0 42px}
+#copyright{margin-top:26px;color:var(--ink);scroll-margin-top:14px}
+#copyright h2{margin-bottom:16px}
+#copyright table{width:100%;border-collapse:collapse;margin:16px 0;text-align:left}
+#copyright th,#copyright td{padding:9px 12px;border-bottom:1px solid var(--line)}
+#copyright thead{background:var(--pale);color:var(--jade)}
+#copyright tbody th{font-weight:500;white-space:nowrap;width:25%;font-variant-numeric:tabular-nums}
+#copyright ul{padding-left:1.35em;margin:16px 0}
+#copyright li{margin-bottom:8px}
+#copyright li::marker{color:var(--red)}
+#copyright .sources{font-size:14px;color:var(--muted)}
+@media(max-width:480px){#copyright th,#copyright td{padding:8px 5px;vertical-align:top}}
 [hidden]{display:none!important}
 @media(max-width:740px){
 main,footer,.bar{width:calc(100% - 32px)}
@@ -76,7 +87,7 @@ h3{font-size:21px}
 <div class="kicker">钱穆著作索引　·　公元前79年 — 公元23年</div>
 <h1>刘向歆父子年谱</h1>
 <p>依钱穆原谱的 72 个年题编写提要，未立年题的年份从略。点人名可筛选，点「通鉴同年」可对读。</p>
-<p>刘向本名更生。刘歆后来改名秀，《通鉴》中的新朝国师刘秀与汉光武帝同名。<a href="#source">编写说明</a></p>
+<p>刘向本名更生。刘歆后来改名秀，《通鉴》中的新朝国师刘秀与汉光武帝同名。<a href="#source">编写说明</a> · <a href="#copyright">版权说明</a></p>
 </header>
 <div id="tools" class="tools" role="search" hidden>
 <input type="search" aria-label="筛选年份、人物或事件" placeholder="搜索前51、刘歆、校书等" id="query" autocomplete="off">
@@ -473,7 +484,27 @@ h3{font-size:21px}
 </main>
 <footer id="source">
 <p>据钱穆<a href="https://www.cp.com.cn/book/5849b7b3-a.html">《两汉经学今古文平议》</a>（商务印书馆，2015 年）所收《刘向歆父子年谱》整理。页码为各年条的起始书页。</p>
-<p>人物与事件提要由本站编写，系年依钱穆考订。《资治通鉴》同年未必记载同一事件，部分链接直达相关段落。 <a href="#top">回到顶部 ↑</a></p>
+<p>人物与事件提要由本站编写，系年依钱穆考订。《资治通鉴》同年未必记载同一事件，部分链接直达相关段落。</p>
+<div id="copyright" role="region" aria-labelledby="copyright-title">
+<h2 id="copyright-title">版权说明<a href="#top">回到顶部 ↑</a></h2>
+<p>按中国大陆现行《著作权法》，<strong>个人作品的著作财产权一般在作者生前及去世后 50 年内受保护</strong>，保护期截至作者去世后第 50 年的 12 月 31 日。钱穆于 1990 年去世，因此这篇年谱的著作财产权保护期持续到 2040 年底。本站仅提供逐年索引和自行编写的提要。</p>
+<table aria-label="《刘向歆父子年谱》发表与著作财产权保护期限">
+<thead><tr><th scope="col">时间</th><th scope="col">事件</th></tr></thead>
+<tbody>
+<tr><th scope="row">1930年</th><td>钱穆在《燕京学报》第 7 期发表《刘向歆父子年谱》。</td></tr>
+<tr><th scope="row">1990年</th><td>钱穆去世。</td></tr>
+<tr><th scope="row">2040年12月31日</th><td>年谱原作的著作财产权保护期届满。</td></tr>
+<tr><th scope="row">2041年1月1日</th><td>原作在中国大陆进入公有领域。</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>个人阅读、学习或研究</strong>时，通常可以使用已发表的年谱。</li>
+<li><strong>写博客</strong>时，为介绍、评论年谱或说明问题，可以适当引用原文。应注明作者和作品名称，引用不得影响原作的正常使用，也不得不合理地损害著作权人的合法权益。</li>
+<li>保护期内，<strong>未经授权将年谱全文放到公开网站</strong>，即使免费、没有广告，也有侵权风险。</li>
+<li><strong>自 2041 年 1 月 1 日起</strong>，按现行规定，原则上可以在中国大陆自由传播钱穆的原作。仍须尊重作者的署名权、修改权和保护作品完整权。现代版本新增的注释、序言及版式设计等，相关权利和保护期需另行判断。</li>
+</ul>
+<p class="sources">参见<a href="https://ipc.court.gov.cn/zh-cn/news/view-6244.html">《中华人民共和国著作权法》</a>第十条、第二十二至二十四条及第三十七条，另见<a href="https://edata.nlpi.edu.tw/CNH/Personage/personage.aspx?ID=0000323">钱穆生平</a>与<a href="https://iqh.ruc.edu.cn/old/jssxwhsyj/xssdzx/18ab4204805b492da2c80bc21e962b82.htm">年谱发表记录</a>。</p>
+</div>
 </footer>
 <script>
 const $ = id => document.getElementById(id);
