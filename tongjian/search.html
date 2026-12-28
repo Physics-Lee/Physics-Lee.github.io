@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant" data-search-site="tongjian">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全文搜尋 | 資治通鑑</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="search.css">
+<script src="search-data.js" defer></script>
+<script src="search.js" defer></script>
+</head>
+<body class="search-page">
+<main>
+<a class="search-back" href="index.html">資治通鑑 · 年份目錄</a>
+<h1>全文搜尋</h1>
+<form class="search-form" action="search.html" method="get" role="search"><label for="search-query">關鍵詞</label><div class="search-fields"><input id="search-query" name="q" type="search" placeholder="搜人名或原文，如 玄武門" maxlength="100" required><button type="submit">搜尋</button></div></form>
+<p class="search-note">支援簡繁字，忽略標點和空格，在同一段內連續比對。</p>
+<noscript><p>全文搜尋需要啟用 JavaScript。</p></noscript>
+<p id="search-status" class="search-status" role="status" data-empty="未找到相符的段落。"></p>
+<ol id="search-results" class="search-results"></ol>
+<nav id="search-pagination" class="search-pagination" aria-label="搜尋結果分頁" hidden></nav>
+<p class="search-source"><a href="sources.html">版本與統計口徑</a></p>
+</main>
+</body>
+</html>

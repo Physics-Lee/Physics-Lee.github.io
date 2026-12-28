@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+  --paper: #faf7ef;
+  --surface: #fffdf8;
+  --ink: #28271f;
+  --muted: #5f5b4f;
+  --line: #dcd4c3;
+  --accent: #335949;
+  --accent-pale: #e9eee5;
+  --serif: "Noto Serif CJK TC", "Source Han Serif TC", "PMingLiU", "SimSun", serif;
+  --sans: system-ui, "Microsoft JhengHei", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--sans); }
+main { width: min(100%, 1056px); margin-inline: auto; padding: 52px 32px 80px; }
+.reading main { width: min(100%, 864px); }
+a { color: var(--accent); text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: var(--serif); }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; letter-spacing: .04em; }
+h2 { font-size: 1.4rem; }
+.catalog-head, .reading-head { padding-bottom: 27px; border-bottom: 1px solid var(--line); }
+.subtitle, .meta { margin-top: 12px; color: var(--muted); }
+.book { display: inline-block; margin-bottom: 10px; font-weight: 650; }
+.actions, .period-nav, .year-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.actions { margin-top: 23px; }
+.actions a, .year-nav a, button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  text-decoration: none;
+}
+.actions a:hover, .year-nav a:hover, .year-link:hover { background: var(--accent-pale); }
+.actions .primary, button { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.actions .primary:hover, button:hover { background: #244438; }
+.jump { margin-top: 22px; }
+.jump label { display: block; margin-bottom: 5px; font-weight: 650; }
+.input-row { display: flex; align-items: end; gap: 8px; }
+input, button { font: inherit; }
+input {
+  width: min(100%, 236px);
+  height: 40px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding-inline: 11px;
+  background: var(--surface);
+  color: var(--ink);
+}
+button { flex-shrink: 0; cursor: pointer; }
+#year-error { color: #953b29; }
+#year-error:not(:empty) { margin-top: 4px; }
+.period-nav { margin: 26px 0 32px; gap: 6px 14px; }
+.period-nav a { display: flex; min-height: 34px; align-items: center; }
+.period { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 32px; scroll-margin-top: 14px; }
+.year-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; margin-top: 12px; }
+.year-link {
+  display: grid;
+  min-height: 39px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+  font-size: .93rem;
+}
+.empty-year { background: transparent; border-style: dashed; color: var(--muted); }
+.meta { display: flex; flex-wrap: wrap; gap: 7px 18px; }
+.year-nav { margin-block: 16px 23px; gap: 7px; }
+.year-nav a { gap: 6px; white-space: nowrap; }
+.year-nav span { font-size: .85rem; color: var(--muted); }
+.excerpt + .excerpt { margin-top: 34px; }
+.excerpt-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.excerpt-head h2 { overflow-wrap: anywhere; }
+.excerpt-head a { font-size: .88rem; }
+.prose { font: clamp(1.12rem, 2.6vw, 1.34rem)/1.95 var(--serif); margin-top: 18px; overflow-wrap: anywhere; }
+.prose p { text-indent: 2em; margin-bottom: .72em; }
+.empty, .notes { margin: 24px 0; }
+.notes p + p { margin-top: .75em; }
+@media (max-width: 520px) {
+  main { padding: 30px 17px 54px; }
+  .actions { gap: 7px; }
+  .actions a, .year-nav a, .year-link { min-height: 44px; }
+  .year-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+  .year-nav a { padding-inline: 7px; font-size: .93rem; }
+}
+@media print {
+  body { background: white; }
+  main { padding: 0; width: auto; }
+  nav, .jump, .actions { display: none; }
+}
